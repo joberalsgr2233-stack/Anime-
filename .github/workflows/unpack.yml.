@@ -1,4 +1,4 @@
-name: Unpack project
+name: unpack.yml
 on: workflow_dispatch
 permissions:
   contents: write
