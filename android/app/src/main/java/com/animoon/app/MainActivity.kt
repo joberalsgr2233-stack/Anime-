@@ -1,4 +1,4 @@
-package com.animoon.app
+package com.AnimoonRoot
 
 import android.content.Intent
 import android.graphics.Color
@@ -74,7 +74,7 @@ private val tabs = listOf(
 )
 
 @Composable
-fun AnimoonApp() {
+fun AnimoonRoot() {
     val nav = rememberNavController()
     val entry by nav.currentBackStackEntryAsState()
     val route = entry?.destination?.route
