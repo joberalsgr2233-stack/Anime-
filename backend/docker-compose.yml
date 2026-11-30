@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: animoon
+      POSTGRES_PASSWORD: animoon
+      POSTGRES_DB: animoon
+    volumes: [pgdata:/var/lib/postgresql/data]
+    ports: ["5432:5432"]
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://animoon:animoon@db:5432/animoon
+    depends_on: [db]
+    ports: ["3000:3000"]
+    command: sh -c "node src/migrate.js && node src/index.js"
+volumes:
+  pgdata:

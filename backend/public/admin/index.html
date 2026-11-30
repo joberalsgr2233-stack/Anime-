@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animoon — لوحة الإدارة</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <section id="login" class="login">
+    <form id="login-form">
+      <h1>ANIMOON</h1>
+      <p>لوحة الإدارة</p>
+      <input name="email" type="email" placeholder="البريد الإلكتروني" required>
+      <input name="password" type="password" placeholder="كلمة المرور" required>
+      <div id="login-err" class="err"></div>
+      <button type="submit">دخول</button>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <nav id="nav">
+      <h1>ANIMOON</h1>
+      <button data-view="dashboard">لوحة المعلومات</button>
+      <button data-view="anime">الأنميات</button>
+      <button data-view="import">استيراد البيانات</button>
+      <button data-view="episodes">الحلقات والمصادر</button>
+      <button data-view="users">المستخدمون</button>
+      <button data-view="comments">التعليقات والبلاغات</button>
+      <button data-view="news">الأخبار</button>
+      <button data-view="notifications">الإشعارات</button>
+      <button data-view="genres">التصنيفات</button>
+      <button data-view="ads">الإعلانات</button>
+      <button id="logout" class="ghost">خروج</button>
+    </nav>
+    <main id="main"></main>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>
