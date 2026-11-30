@@ -49,7 +49,7 @@ class MainActivity : AppCompatActivity() {
         Sync.pushAsync(this)
         Sync.pullAsync(this)
         if (savedInstanceState == null) handleIntent(intent)
-        setContent { AnimoonTheme { AnimoonApp() } }
+        setContent { AnimoonTheme { AnimoonRoot() } }
     }
 
     override fun onNewIntent(intent: Intent) {
